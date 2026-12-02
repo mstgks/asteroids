@@ -1,7 +1,7 @@
 from circleshape import CircleShape
 import pygame
 from logger import log_event
-from constants import *
+from settings import *
 import random
 
 class Asteroid(CircleShape):

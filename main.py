@@ -1,6 +1,6 @@
 import pygame
 import sys
-from constants import *
+from settings import SCREEN_HEIGHT, SCREEN_WIDTH, god_mode
 from logger import log_state, log_event
 from player import Player
 from asteroid import Asteroid
@@ -37,9 +37,10 @@ def main():
 
         for asteroid in asteroids:
             if asteroid.collides_with(player):
-                log_event("player_hit")
-                print("Game over!")
-                sys.exit()
+                if god_mode == False:
+                    log_event("player_hit")
+                    print("Game over!")
+                    sys.exit()
             for shot in shots:
                 if shot.collides_with(asteroid):
                     log_event("asteroid_shot")

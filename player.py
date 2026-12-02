@@ -1,6 +1,6 @@
 import pygame
 from circleshape import CircleShape
-from constants import *
+from settings import *
 from shot import Shot
 
 class Player(CircleShape):
